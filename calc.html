@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        table{
+            background-color: rgb(248, 6, 6);
+            border-radius: 20px;
+            box-shadow: 2px 2px 4px black;
+        }
+        table tr,td{
+            padding: 10px;
+            position: relative;
+        }
+        #resultArea{
+            width: 93%;
+            height: 100px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 6px black;
+            font-size: 25px;
+            padding: 10px;
+            border: 2px solid rgb(250, 253, 36);
+        }
+        .btn{
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            font-size: 25px;
+            font-weight: bold;
+            border: none;
+            background-color: aliceblue;
+            box-shadow:inset -2px -2px 5px black;
+            transition: 0.2s;
+        }
+        .btn:hover{
+            cursor: pointer;
+            box-shadow:inset 2px 2px 5px black;
+        }
+        .operaterBtn{
+            color: royalblue;
+        }
+        .clearBtn{
+            color: crimson;
+        }
+        .backspaceBtn{
+            background-color: royalblue;
+            color: white;
+        }
+        .equalBtn{
+            position: absolute;
+            background-color: royalblue;
+            color: white;
+            border-radius: 55px;
+            width: 80px;
+            height:180px;
+            top:12px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <table >
+        <tr><td colspan="4"><input type="text" id="resultArea" value="" placeholder="Calculater" ></td></tr>
+        <tr>
+            <td><button class="btn clearBtn" onclick="clearbtn()">C</button></td>
+            <td><button class="btn operaterBtn" onclick="div()" >/</button></td>
+            <td><button class="btn operaterBtn" onclick="mult()" >*</button></td>
+            <td><button class="btn backspaceBtn" onclick="backspace()">X</button></td>
+        </tr>
+        <tr>
+            <td><button class="btn" onclick="numVal(7)" >7</button></td>
+            <td><button class="btn" onclick="numVal(8)" >8</button></td>
+            <td><button class="btn" onclick="numVal(9)" >9</button></td>
+            <td><button class="btn operaterBtn" onclick="sub()">-</button></td>
+        </tr>
+        <tr>
+            <td><button class="btn" onclick="numVal(4)" >4</button></td>
+            <td><button class="btn" onclick="numVal(5)" >5</button></td>
+            <td><button class="btn" onclick="numVal(6)" >6</button></td>
+            <td><button class="btn operaterBtn" onclick="add()">+</button></td>
+        </tr>
+        <tr>
+            <td><button class="btn" onclick="numVal(1)" >1</button></td>
+            <td><button class="btn" onclick="numVal(2)" >2</button></td>
+            <td><button class="btn" onclick="numVal(3)" >3</button></td>
+            <td><button class="btn equalBtn" onclick="equal()">=</button></td>
+        </tr>
+        <tr>
+            <td><button class="btn operaterBtn" onclick="mod()">%</button></td>
+            <td><button class="btn" onclick="numVal(0)" >0</button></td>
+            <td><button class="btn" onclick="dot()">.</button></td>
+        </tr>
+    </table>
+
+
+    <script src="calcScript.js"></script>
+</body>
+</html>
